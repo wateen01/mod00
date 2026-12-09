@@ -1,0 +1,35 @@
+|                             ACTION                        |           OWNER           |           DEADLINE           |
+| -------------------------------------------------------------------------------------------------------------------- |
+| Send the matt brass 3D renders of the 3 lamps.            | Sofia Reyes               |    In 3 days                 |
+|                                                           |                           |                              |
+| Produce the 3 matt brass prototypes.                      | Thomas Petit              |    In 10 days                |
+|                                                           |                           |                              |
+| Confirm the final order quantity with Bazar Betelgeuse.   | You (Project Manager)     |    Within 6 days             |
+|                                                           |                           |                              |
+| Inform Helena that 2,000 units are impossible for launch  | You (Project Manager)     |    During the client call    |
+| and propose a maximum of 1,800 units.                     |                           |                              |
+|                                                           |                           |                              |
+| Arrange a call with Helena to discuss concerns and        | You (Project Manager)     |    Within the next few days  |
+| reassure her.                                             |                           |                              |
+|                                                           |                           |                              |
+| Confirm the delivery of 300 additional globes with        | Thomas Petit              |    As soon as possible       |
+| Santraginus Glass.                                        |                           |                              |
+|                                                           |                           |                              |
+| Confirm the exact number of globes with Aiko for          | You (Project Manager)     |    Within 6 days             |
+| transport booking.                                        |                           |                              |
+|                                                           |                           |                              |
+| Review the new brand guidelines and confirm packaging     | You (Project Manager)     |    Before the logo change    |
+| requirements.                                             |                           |    in 12 days                |
+|                                                           |                           |                              |
+| Update the AUBE packaging files with the new logo.        | Sofia Reyes               |Before packaging goes to print|
+|                                                           |                           |                              |
+| Obtain Helena's approval of the updated packaging files.  | You / Helena Brandt       |    Before printing           |
+|                                                           |                           |                              |
+| Coordinate production, assembly and transport schedules   | Thomas Petit / Aiko Nguyen|    Launch in 45 days         |
+| to protect the launch date.                               |                           |                              |
+|                                                           |                           |                              |
+| Prepare the AUBE status update covering progress, risks   | You (Project Manager)     |   In 3 days, before 9:00 a.m |
+| and recommendations.                                      |                           |                              |
+|                                                           |                           |                              |
+| Communicate the confirmed quantities and delivery plan    | You (Project Manager)     |    During the client call    |
+| to Helena.                                                |                           |                              |
