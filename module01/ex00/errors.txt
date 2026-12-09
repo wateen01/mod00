@@ -1,0 +1,12 @@
+MISTAKE 1
+- What the AI says: The Young Traveller Grant is available to all private-sector employees under 35.
+- What the portal says (section §2): It is only for people under 30 who are undertaking an apprenticeship or vocational training.
+- How I found out: I compared the AI's answer with section §2 of the official portal and found that the age limit and eligibility conditions were incorrect.
+MISTAKE 2
+- What the AI says: The Large Family Bonus is available to families with two dependent children.
+- What the portal says (section §3): Families must have at least three dependent children, with the youngest under two years old or expected.
+- How I found out: I checked section §3 and discovered that having two children aged 9 and 6 does not meet the requirements.
+MISTAKE 3
+- What the AI says: Families moving for work can claim a Family Mobility tax credit worth 25% of moving costs, up to €2,000, by declaring it in box 7MF.
+- What the portal says (section §5): Employees who move because their workplace changes may deduct actual moving expenses instead of the standard 10% allowance, provided they keep their receipts. The portal does not mention this tax credit or box 7MF.
+- How I found out: I compared the AI's claim with sections §5 and the portal's final statement, which says no other moving benefits are currently offered.

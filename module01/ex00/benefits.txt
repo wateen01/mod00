@@ -1,0 +1,9 @@
+| Benefit | Organisation | Main conditions | Portal section |
+|---------|--------------|-----------------|----------------|
+| Work Mobility Pass | Galactic Housing Fund | Private company with at least 10 employees; moving for work reasons; application before paying moving costs. | §1 |
+| Young Traveller Grant | Galactic Housing Fund | Under 30; in an apprenticeship or vocational training; rents near the training centre or host company. | §2 |
+| Large Family Bonus | Galactic Family Fund | At least 3 dependent children; youngest child under 2 years old or expected; subject to income conditions. | §3 |
+| Towel Grant | Galactic Mobility Office | Moving main residence to another planet; household income below €60,000; application within 3 months of moving in. | §4 |
+| Moving costs deduction | Galactic Tax Administration | Employee moves because their workplace changes; chooses actual expenses instead of the standard 10% allowance; keeps receipts. | §5 |
+| Employer contribution | Employer | Employees affected by relocation or headquarters transfer; depends on the company or collective agreement. | §6 |
+| Stellar Retirement Bonus | Galactic Pension Fund | Retired people over 65 who move to a smaller or adapted home. | §7 |
