@@ -1,0 +1,97 @@
+MESSAGE 1
+
+- Tool used: ChatCPT
+
+- Original prompt: write me an email for my boss
+
+- Result: Sure. What would you like to tell your boss?
+
+- Improved prompt: 
+context: I am an employee at Lumio
+goal: Ask my manager Marek how Lumio is move to Magrathea will work exact date and time, what everyone has to prepare, and what is covered
+constraints: Short, professional, polite, concise, ready to send
+format: Email
+
+- Result:
+Hi Marek,
+
+Could you please clarify how Lumio’s move to Magrathea will be organised?
+
+I'd appreciate some details about the exact date and time, what everyone needs to prepare beforehand, and what will be covered as part of the move.
+
+Thank you for your help.
+
+Best regards,
+[Your Name]
+
+- What made the difference: The improved prompt provided more details about the situation and what I wanted to ask, so the AI could write a clear, polite, and specific email to my manager
+
+
+
+
+MESSAGE 2
+
+- Tool used: ChatCPT
+
+- Original prompt: dinner idea
+
+- Result:
+Here are some simple dinner ideas:
+1. Chicken Alfredo Pasta – Creamy pasta with chicken and parmesan.
+
+- Improved prompt:
+context: I have a household of 4 (including 2 children) and we’re in the middle of moving.
+goal: Suggest a quick dinner that is easy to make between packing boxes.
+constraints: Fast to prepare, simple ingredients, kid-friendly, minimal cleanup.
+format: Short recipe or meal idea with clear steps.
+
+- Result:
+One-Pan Chicken & Cheese Quesadillas 🌮
+Perfect for a busy moving day! Ready in 15–20 minutes, kid-friendly, and requires very little cleanup.
+
+Ingredients (serves 4):
+- 4 large tortillas
+- 2 cups cooked chicken (leftover or rotisserie)
+- 1 cup shredded cheese
+- 1 tomato, chopped (optional)
+- A little butter or olive oil
+- Optional: ketchup or yoghurt for dipping
+Steps:
+1. Mix the cooked chicken and shredded cheese in a bowl.
+2. Place the mixture on half of each tortilla and fold it over.
+3. Heat a little oil in a frying pan.
+4. Cook each quesadilla for 2–3 minutes per side until golden and the cheese melts.
+5. Cut into triangles and serve.
+To keep cleanup minimal:
+- Use pre-cooked chicken.
+- Serve directly on paper plates.
+- Add some cucumber or fruit on the side.
+Moving-day bonus: You only need one pan, one bowl, and a chopping board. Back to packing in no time!
+
+- What made the difference: The improved prompt gave more details so the AI suggested a practical and quick meal that fits my situation
+
+
+
+MESSAGE 3
+
+- Tool used: ChatCPT
+
+- Original prompt: explain pensions
+
+- Result:
+A pension is a regular amount of money that a person receives after they retire from working.
+The main purpose of a pension is to provide financial support when someone is too old to work or decides to stop working.
+
+- Improved prompt:
+context: I am explaining something to my 9-year-old child.
+goal: Explain pensions simply because they asked why their grandmother doesn’t work any more.
+constraints: Very simple language, age-appropriate, clear and reassuring, no complicated financial terms.
+format: Short spoken explanation (like something a parent would say out loud).
+
+- Result:
+You know how people work when they're adults to earn money? Well, when people get older, they sometimes stop working and enjoy more time with their family.
+A pension is money that people receive when they retire. It's a little like getting a regular allowance after spending many years working!
+So Grandma doesn't need to go to work anymore because she has money coming in to help her pay for the things she needs.
+Now she can enjoy more time relaxing, doing things she likes, and spending time with her family!
+
+- What made the difference: The improved prompt explained who needed the information so he can can understand
