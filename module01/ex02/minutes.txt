@@ -4,25 +4,28 @@ MINUTES — Marketing Launch of the OB Range
 
 DECISIONS
 
- - Retail price: The final retail price of the OB bedside lamp is set at €79, instead of the initially proposed €89, to match Beetle Juice Bazaar's entry-level positioning. The price remains profitable.
- - Photo shoot: The photo shoot is rescheduled to 14 days from the meeting because the photographer is unavailable on the original date.
- - Advertising budget: The proposed advertising budget is reduced from €15,000 to €12,000, subject to Finance Department approval.
+ - Retail price: The AUBE bedside lamp will retail at €79, instead of the initially proposed €89, to match Bazar Betelgeuse's entry-level positioning.
+ - Photo shoot: The photo shoot is scheduled for 23 December 2026 (in 14 days), instead of the original date in 11 days, due to the photographer's availability.
+ - Advertising budget: The proposed budget is reduced from €15,000 to €12,000, subject to approval by the Finance Department.
  - Advertising channels: The proposed campaign will mainly use the Sub Ether network, with additional inserts in The Hitchhiker's Guide to the Galaxy.
- - Influencers: No final decision is made. The team will reconsider influencer collaboration after the advertising budget is approved.
+ - Launch visuals: The photos must be delivered within three weeks at the latest to meet the launch schedule.
 
 ACTIONS
 
-|                                       What                                       |               Who               |                  By when |
-|------                                                                         |-----|---------|
-| Produce the matt brass prototypes for the bedside lamps.                      |      Thomas | In 9 days (18 December) |
-| Confirm the new photo shoot date with the photographer.                       |                    Meeting chair | As soon as possible |
-| Write and send the photo shoot brief.                                         |                               Sofia | Within 1 week (16 December) |
-| Prepare the revised advertising budget breakdown (€12,000).                   |                         Leo | In 4 days (13 December) |
-| Submit the €12,000 advertising budget to the Finance Department for approval. |       Marek | In 8 days (17 December) |
-| Send the influencer list with estimated costs.                                |                                      Leo | In 8 days (17 December) |
-| Deliver the photo shoot pictures for the launch visuals.                      |                        Sofia / Photographer |     Within 3 weeks (30 December) |
-| Update the meeting minutes with the final retail price of €79.                |                      Meeting chair | Today (9 December) |
+|                                       What                                    |         Who           |            By when            |
+|-------------------------------------------------------------------------------|-----------------------|-------------------------------|
+| Produce the matt brass prototypes for the bedside lamps.                      | Thomas                | In 9 days (18 December)       |
+| Confirm the new photo shoot date with the photographer.                       | Meeting chair         | As soon as possible           |
+| Write and send the photo shoot brief.                                         | Sofia                 | Within 1 week (16 December)   |
+| Prepare the revised advertising budget breakdown (€12,000).                   | Leo                   | In 4 days (13 December)       |
+| Submit the €12,000 advertising budget to the Finance Department for approval. | Marek                 | In 8 days (17 December)       |
+| Send the influencer list with estimated costs.                                | Leo                   | In 8 days (17 December)       |
+| Deliver the photo shoot pictures for the launch visuals.                      | Sofia / Photographer  | Within 3 weeks (30 December)  |
+| Update the meeting minutes with the final retail price of €79.                | Meeting chair         | Today (9 December)            |
+
+
 OPEN ISSUES
-- ...
 
-
+- Influencer strategy: No decision was made on whether influencers should be paid or simply receive AUBE lamps.
+- The influencer strategy will be discussed once Leo has submitted the list and cost estimates and the advertising budget has been approved by Finance.
+- Budget approval: The €12,000 advertising budget is still awaiting approval from the Finance Department.
