@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moving Planner</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            color: #333;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #263b55;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            color: #263b55;
+        }
+
+        .countdown {
+            background: #263b55;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        .countdown p {
+            margin-bottom: 15px;
+        }
+
+        .timer {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .time-box {
+            background: #ffffff;
+            color: #263b55;
+            padding: 15px;
+            border-radius: 8px;
+            min-width: 75px;
+        }
+
+        .time-box span {
+            display: block;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .time-box small {
+            font-size: 12px;
+        }
+
+        .task-section {
+            margin-top: 25px;
+        }
+
+        .input-group {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        input[type="text"] {
+            flex: 1;
+            min-width: 0;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        button {
+            border: none;
+            padding: 12px 18px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .add-btn {
+            background: #263b55;
+            color: white;
+        }
+
+        .add-btn:hover {
+            background: #385777;
+        }
+
+        .task-list {
+            list-style: none;
+        }
+
+        .task-list li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .task-list li span {
+            flex: 1;
+            overflow-wrap: anywhere;
+        }
+
+        .task-list input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+        }
+
+        .completed {
+            text-decoration: line-through;
+            color: #999;
+        }
+
+        .delete-btn {
+            background: #e74c3c;
+            color: white;
+            padding: 8px 12px;
+        }
+
+        .delete-btn:hover {
+            background: #c0392b;
+        }
+
+        .progress-section {
+            margin-top: 30px;
+        }
+
+        .progress-info {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 18px;
+            background: #e5e5e5;
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            width: 0%;
+            background: #27ae60;
+            border-radius: 20px;
+            transition: width 0.3s ease;
+        }
+
+        .empty-message {
+            text-align: center;
+            color: #999;
+            padding: 20px;
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                margin: 10px auto;
+                padding: 18px;
+            }
+
+            h1 {
+                font-size: 23px;
+            }
+
+            .timer {
+                gap: 8px;
+            }
+
+            .time-box {
+                min-width: 65px;
+                padding: 12px 8px;
+            }
+
+            .time-box span {
+                font-size: 21px;
+            }
+
+            .input-group {
+                flex-direction: column;
+            }
+
+            .add-btn {
+                width: 100%;
+            }
+
+            .task-list li {
+                padding: 10px 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Moving Planner</h1>
+
+        <!-- Countdown -->
+        <div class="countdown">
+            <h2 style="color: white;">Time Until Moving Day</h2>
+            <p>January 16, 2027 - 08:00 AM</p>
+
+            <div class="timer">
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <small>Days</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <small>Hours</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <small>Minutes</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <small>Seconds</small>
+                </div>
+            </div>
+        </div>
+
+        <!-- Task List -->
+        <div class="task-section">
+
+            <h2>Moving Tasks</h2>
+
+            <div class="input-group">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter a new task..."
+                >
+
+                <button class="add-btn" onclick="addTask()">
+                    Add Task
+                </button>
+            </div>
+
+            <ul class="task-list" id="taskList"></ul>
+
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-section">
+
+            <div class="progress-info">
+                <strong>Overall Progress</strong>
+                <strong id="percentage">0%</strong>
+            </div>
+
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        // Countdown
+        const moveDate = new Date(2027, 0, 16, 8, 0, 0);
+
+        function updateCountdown() {
+            const now = new Date();
+            const difference = moveDate - now;
+
+            if (difference <= 0) {
+                document.getElementById("days").textContent = "00";
+                document.getElementById("hours").textContent = "00";
+                document.getElementById("minutes").textContent = "00";
+                document.getElementById("seconds").textContent = "00";
+                return;
+            }
+
+            const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+            const hours = Math.floor(
+                (difference / (1000 * 60 * 60)) % 24
+            );
+            const minutes = Math.floor(
+                (difference / (1000 * 60)) % 60
+            );
+            const seconds = Math.floor(
+                (difference / 1000) % 60
+            );
+
+            document.getElementById("days").textContent = days;
+            document.getElementById("hours").textContent = hours;
+            document.getElementById("minutes").textContent = minutes;
+            document.getElementById("seconds").textContent = seconds;
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+
+        // Load saved tasks
+        let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+
+        function saveTasks() {
+            localStorage.setItem("tasks", JSON.stringify(tasks));
+        }
+
+
+        // Display tasks
+        function displayTasks() {
+            const taskList = document.getElementById("taskList");
+
+            taskList.innerHTML = "";
+
+            if (tasks.length === 0) {
+                taskList.innerHTML =
+                    '<li class="empty-message">No tasks yet. Add your first task!</li>';
+            }
+
+            tasks.forEach(function(task, index) {
+
+                const li = document.createElement("li");
+
+                const checkbox = document.createElement("input");
+                checkbox.type = "checkbox";
+                checkbox.checked = task.completed;
+
+                checkbox.addEventListener("change", function() {
+                    tasks[index].completed = checkbox.checked;
+                    saveTasks();
+                    displayTasks();
+                });
+
+                const span = document.createElement("span");
+                span.textContent = task.name;
+
+                if (task.completed) {
+                    span.classList.add("completed");
+                }
+
+                const deleteBtn = document.createElement("button");
+                deleteBtn.textContent = "Delete";
+                deleteBtn.classList.add("delete-btn");
+
+                deleteBtn.addEventListener("click", function() {
+                    tasks.splice(index, 1);
+                    saveTasks();
+                    displayTasks();
+                });
+
+                li.appendChild(checkbox);
+                li.appendChild(span);
+                li.appendChild(deleteBtn);
+
+                taskList.appendChild(li);
+
+            });
+
+            updateProgress();
+        }
+
+
+        // Add a new task
+        function addTask() {
+            const input = document.getElementById("taskInput");
+            const taskName = input.value.trim();
+
+            if (taskName === "") {
+                return;
+            }
+
+            tasks.push({
+                name: taskName,
+                completed: false
+            });
+
+            saveTasks();
+
+            input.value = "";
+
+            displayTasks();
+        }
+
+
+        // Add task when pressing Enter
+        document.getElementById("taskInput").addEventListener(
+            "keydown",
+            function(event) {
+                if (event.key === "Enter") {
+                    addTask();
+                }
+            }
+        );
+
+
+        // Update progress bar
+        function updateProgress() {
+            const total = tasks.length;
+
+            const completed = tasks.filter(function(task) {
+                return task.completed;
+            }).length;
+
+            let percentage = 0;
+
+            if (total > 0) {
+                percentage = Math.round((completed / total) * 100);
+            }
+
+            document.getElementById("percentage").textContent =
+                percentage + "%";
+
+            document.getElementById("progressFill").style.width =
+                percentage + "%";
+        }
+
+
+        // Initial display
+        displayTasks();
+
+    </script>
+
+</body>
+</html>
